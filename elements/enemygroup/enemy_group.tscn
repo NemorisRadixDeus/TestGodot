@@ -5,9 +5,56 @@
 
 [node name="EnemyGroup" type="Node2D" unique_id=1534731228]
 script = ExtResource("1_ih2y3")
-enemy_scene = ExtResource("1_0hcgy")
 
 [node name="enemy" parent="." unique_id=773927538 instance=ExtResource("1_0hcgy")]
-position = Vector2(246.99998, 24)
+position = Vector2(250, 24)
+
+[node name="enemy2" parent="." unique_id=155207397 instance=ExtResource("1_0hcgy")]
+position = Vector2(250, 48)
+
+[node name="enemy3" parent="." unique_id=1143082890 instance=ExtResource("1_0hcgy")]
+position = Vector2(250, 72)
+
+[node name="enemy4" parent="." unique_id=323159847 instance=ExtResource("1_0hcgy")]
+position = Vector2(250, 96)
+
+[node name="enemy5" parent="." unique_id=1846208574 instance=ExtResource("1_0hcgy")]
+position = Vector2(250, 120)
+
+[node name="enemy6" parent="." unique_id=138680837 instance=ExtResource("1_0hcgy")]
+position = Vector2(250, 144)
+
+[node name="enemy7" parent="." unique_id=568888416 instance=ExtResource("1_0hcgy")]
+position = Vector2(250, 168)
+
+[node name="enemy8" parent="." unique_id=1134564605 instance=ExtResource("1_0hcgy")]
+position = Vector2(250, 190)
+
+[node name="enemy9" parent="." unique_id=688878796 instance=ExtResource("1_0hcgy")]
+position = Vector2(250, 214)
+
+[node name="enemy10" parent="." unique_id=1814051764 instance=ExtResource("1_0hcgy")]
+position = Vector2(225, 35)
+
+[node name="enemy11" parent="." unique_id=1234334420 instance=ExtResource("1_0hcgy")]
+position = Vector2(225, 59)
+
+[node name="enemy12" parent="." unique_id=1971316170 instance=ExtResource("1_0hcgy")]
+position = Vector2(225, 83)
+
+[node name="enemy13" parent="." unique_id=436585185 instance=ExtResource("1_0hcgy")]
+position = Vector2(225, 107)
+
+[node name="enemy14" parent="." unique_id=1035048160 instance=ExtResource("1_0hcgy")]
+position = Vector2(225, 179)
+
+[node name="enemy15" parent="." unique_id=266502706 instance=ExtResource("1_0hcgy")]
+position = Vector2(225, 155)
+
+[node name="enemy16" parent="." unique_id=1286530781 instance=ExtResource("1_0hcgy")]
+position = Vector2(225, 203)
+
+[node name="enemy17" parent="." unique_id=703629427 instance=ExtResource("1_0hcgy")]
+position = Vector2(225, 131)
 
 [node name="Timer" type="Timer" parent="." unique_id=443232165]
