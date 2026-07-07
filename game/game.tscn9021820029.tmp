@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://lju8rbqgrtpf"]
+
+[ext_resource type="Texture2D" uid="uid://crvn0g8shcoy0" path="res://Assets/backgrounds/background 4/1.png" id="1_l1rk1"]
+[ext_resource type="PackedScene" uid="uid://dena0j55rnx1c" path="res://elements/player/flyer_archer.tscn" id="2_vasa2"]
+[ext_resource type="PackedScene" uid="uid://c6yv2lvfbewxd" path="res://elements/wall/wall.tscn" id="3_h7iqs"]
+[ext_resource type="PackedScene" uid="uid://cc1dlrfju2y3h" path="res://elements/enemy/enemy.tscn" id="4_4fuuu"]
+
+[node name="game" type="Node2D" unique_id=1275139923]
+texture_filter = 3
+
+[node name="background" type="Sprite2D" parent="." unique_id=290880598]
+texture_repeat = 2
+position = Vector2(128, 120)
+texture = ExtResource("1_l1rk1")
+region_enabled = true
+region_rect = Rect2(0, 0, 256, 240)
+
+[node name="Flyer_archer" parent="." unique_id=1050761140 instance=ExtResource("2_vasa2")]
+position = Vector2(17, 124)
+
+[node name="Wall" parent="." unique_id=335745363 instance=ExtResource("3_h7iqs")]
+
+[node name="Wall2" parent="." unique_id=2081469895 instance=ExtResource("3_h7iqs")]
+position = Vector2(0, 240)
+
+[node name="enemy" parent="." unique_id=773927538 instance=ExtResource("4_4fuuu")]
+position = Vector2(245, 38)

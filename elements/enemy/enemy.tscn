@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://cc1dlrfju2y3h"]
+
+[ext_resource type="Script" uid="uid://mug40g3tq4l1" path="res://elements/enemy/enemy.gd" id="1_j4vrh"]
+[ext_resource type="Texture2D" uid="uid://cikicdahg17ow" path="res://Assets/Tiny Swords (Free Pack)/Units/Red Units/Lancer/Lancer_Run.png" id="1_jl78b"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_btx3p"]
+atlas = ExtResource("1_jl78b")
+region = Rect2(0, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uxutw"]
+atlas = ExtResource("1_jl78b")
+region = Rect2(320, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88sqy"]
+atlas = ExtResource("1_jl78b")
+region = Rect2(640, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wgbob"]
+atlas = ExtResource("1_jl78b")
+region = Rect2(960, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p6vme"]
+atlas = ExtResource("1_jl78b")
+region = Rect2(1280, 0, 320, 320)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rectw"]
+atlas = ExtResource("1_jl78b")
+region = Rect2(1600, 0, 320, 320)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4m5b6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_btx3p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uxutw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88sqy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wgbob")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p6vme")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rectw")
+}],
+"loop": 1,
+"name": &"lancer_run_anim",
+"speed": 10.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"new_animation",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4m5b6"]
+radius = 23.0
+height = 84.0
+
+[node name="enemy" type="CharacterBody2D" unique_id=773927538]
+scale = Vector2(0.2, 0.2)
+collision_layer = 4
+collision_mask = 3
+script = ExtResource("1_j4vrh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1226301839]
+sprite_frames = SubResource("SpriteFrames_4m5b6")
+animation = &"lancer_run_anim"
+autoplay = "lancer_run_anim"
+frame = 4
+frame_progress = 0.55884683
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1091929514]
+position = Vector2(0, -1)
+shape = SubResource("CapsuleShape2D_4m5b6")

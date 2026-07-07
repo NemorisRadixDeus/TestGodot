@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://dena0j55rnx1c"]
+
+[ext_resource type="Script" uid="uid://d3ohy27ithncs" path="res://elements/player/flyer_archer.gd" id="1_jq1ax"]
+[ext_resource type="Texture2D" uid="uid://nx482bht1l6c" path="res://Assets/Tiny Swords (Free Pack)/Units/Black Units/Archer/Archer_Run.png" id="1_pusrx"]
+[ext_resource type="Texture2D" uid="uid://d1mopspov5bou" path="res://Assets/Tiny Swords (Free Pack)/Units/Black Units/Archer/Archer_Shoot.png" id="1_yjhhh"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b6e67"]
+atlas = ExtResource("1_pusrx")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7spyy"]
+atlas = ExtResource("1_pusrx")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_186b3"]
+atlas = ExtResource("1_pusrx")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jb6c7"]
+atlas = ExtResource("1_pusrx")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c2mfn"]
+atlas = ExtResource("1_yjhhh")
+region = Rect2(0, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nudc3"]
+atlas = ExtResource("1_yjhhh")
+region = Rect2(192, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2yd0u"]
+atlas = ExtResource("1_yjhhh")
+region = Rect2(384, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gqqda"]
+atlas = ExtResource("1_yjhhh")
+region = Rect2(576, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vw0dv"]
+atlas = ExtResource("1_yjhhh")
+region = Rect2(768, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_arscp"]
+atlas = ExtResource("1_yjhhh")
+region = Rect2(960, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2w5x"]
+atlas = ExtResource("1_yjhhh")
+region = Rect2(1152, 0, 192, 192)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jxgfn"]
+atlas = ExtResource("1_yjhhh")
+region = Rect2(1344, 0, 192, 192)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4m5b6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b6e67")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7spyy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_186b3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jb6c7")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c2mfn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nudc3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2yd0u")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gqqda")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vw0dv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_arscp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2w5x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jxgfn")
+}],
+"loop": 1,
+"name": &"shoot",
+"speed": 8.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_4m5b6"]
+radius = 47.010635
+
+[node name="Flyer_archer" type="CharacterBody2D" unique_id=1050761140]
+scale = Vector2(0.5, 0.5)
+script = ExtResource("1_jq1ax")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2068019112]
+sprite_frames = SubResource("SpriteFrames_4m5b6")
+animation = &"run"
+autoplay = "run"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=90025444]
+position = Vector2(-1, -6)
+shape = SubResource("CircleShape2D_4m5b6")
